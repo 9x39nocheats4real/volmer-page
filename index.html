@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- 1. TITLE: Самый важный тег. Должен содержать Имя Фамилию и профессию -->
+    <title>[Имя Фамилия] — [Ваша профессия/должность], [Город]</title>
+    
+    <!-- 2. DESCRIPTION: То, что будет написано под ссылкой в поиске -->
+    <meta name="description" content="Официальная страница [Имя Фамилия]. [Ваша профессия], эксперт в [область]. Ссылки на официальные социальные сети и публикации в СМИ.">
+    
+    <!-- 3. KEYWORDS (для Яндекса все еще имеет небольшой вес) -->
+    <meta name="keywords" content="[Имя Фамилия], [Имя Фамилия] [Профессия], [Имя Фамилия] [Город]">
+
+    <!-- 4. OPEN GRAPH (для красивых ссылок в Telegram/WhatsApp) -->
+    <meta property="og:title" content="[Имя Фамилия] — Официальный сайт">
+    <meta property="og:description" content="Ссылки на официальные ресурсы, Instagram и публикации в СМИ.">
+    <meta property="og:image" content="https://ссылка-на-ваше-фото.jpg">
+    <meta property="og:type" content="profile">
+
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+        .profile-header { text-align: center; margin-bottom: 40px; }
+        .profile-photo { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 3px solid #eee; }
+        h1 { margin: 0; font-size: 2.2em; color: #111; }
+        .subtitle { color: #666; font-size: 1.2em; margin-top: 10px; }
+        .bio { text-align: center; margin-bottom: 40px; color: #444; }
+        .links-section { display: flex; flex-direction: column; gap: 15px; max-width: 500px; margin: 0 auto; }
+        .link-card { display: flex; align-items: center; padding: 20px; border: 1px solid #e0e0e0; border-radius: 12px; text-decoration: none; color: #333; transition: all 0.2s; background: #fff; }
+        .link-card:hover { border-color: #007bff; box-shadow: 0 4px 12px rgba(0,123,255,0.1); transform: translateY(-2px); }
+        .link-icon { font-size: 24px; margin-right: 15px; }
+        .link-text strong { display: block; font-size: 1.1em; margin-bottom: 4px; }
+        .link-text span { font-size: 0.9em; color: #666; }
+        footer { text-align: center; margin-top: 60px; color: #999; font-size: 0.9em; border-top: 1px solid #eee; padding-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <header class="profile-header">
+        <!-- ВАЖНО: В alt обязательно должно быть ваше имя! -->
+        <img src="ваше-фото.jpg" alt="Фотография [Имя Фамилия], [Профессия]" class="profile-photo">
+        <h1>[Имя Фамилия]</h1>
+        <p class="subtitle">[Ваша профессия] | [Город/Страна]</p>
+    </header>
+
+    <main>
+        <!-- Краткая биография. Поисковики любят текст. Упомяните имя 2-3 раза естественно. -->
+        <section class="bio">
+            <p>Приветствую! Я <strong>[Имя Фамилия]</strong>, занимаюсь [чем занимаетесь] более [X] лет. 
+            Специализируюсь на [ключевые навыки]. Эта страница создана для того, чтобы вы могли легко найти мои официальные ресурсы и публикации, а не страницы моих тезок.</p>
+        </section>
+
+        <!-- Ссылки с правильным анкорным текстом (это очень важно для SEO!) -->
+        <section class="links-section">
+            
+            <!-- Ссылка на Instagram -->
+            <a href="https://instagram.com/ваш_ник" class="link-card" target="_blank" rel="noopener noreferrer">
+                <span class="link-icon">📸</span>
+                <div class="link-text">
+                    <strong>Официальный Instagram [Имя Фамилия]</strong>
+                    <span>@ваш_ник — личный блог, рабочие процессы и жизнь</span>
+                </div>
+            </a>
+
+            <!-- Ссылка на статью -->
+            <a href="https://ссылка-на-статью-в-журнале.com" class="link-card" target="_blank" rel="noopener noreferrer">
+                <span class="link-icon">📰</span>
+                <div class="link-text">
+                    <strong>Статья [Имя Фамилия] в журнале [Название]</strong>
+                    <span>Материал о [тема статьи] от [Дата/Год]</span>
+                </div>
+            </a>
+
+            <!-- Дополнительные ссылки (LinkedIn, Telegram, HH.ru) -->
+            <a href="https://t.me/ваш_канал" class="link-card" target="_blank" rel="noopener noreferrer">
+                <span class="link-icon">✈️</span>
+                <div class="link-text">
+                    <strong>Telegram-канал [Имя Фамилия]</strong>
+                    <span>Экспертные заметки и новости</span>
+                </div>
+            </a>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 [Имя Фамилия]. Все права защищены.</p>
+        <p>Связь: <a href="mailto:email@example.com">email@example.com</a></p>
+    </footer>
+
+    <!-- 5. SCHEMA.ORG (Секретное оружие для личного бренда) -->
+    <!-- Этот код невидим для людей, но говорит Google/Яндексу: "Эта страница о конкретном человеке" -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "[Имя Фамилия]",
+      "jobTitle": "[Ваша профессия]",
+      "url": "https://ваш-домен.github.io",
+      "image": "https://ссылка-на-ваше-фото.jpg",
+      "sameAs": [
+        "https://instagram.com/ваш_ник",
+        "https://ссылка-на-статью-в-журнале.com",
+        "https://linkedin.com/in/ваш-профиль"
+      ],
+      "description": "[Краткое описание вашей деятельности]"
+    }
+    </script>
+
+</body>
+</html>
